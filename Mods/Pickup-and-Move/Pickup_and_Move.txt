@@ -5,7 +5,7 @@ ICARUS Week 261
 Move loaded storage, workbenches and supported processors without emptying them first.
 
 WEEK 261 COMPATIBILITY UPDATE
-- Updated native light-slot mount metadata for Week 261. No intended gameplay or feature changes.
+- Mod is updated, playtested and confirmed working with week 261
 
 BUGFIXES
 1.1.2 - Fixed four incorrect blueprint offsets that could cause a crash
