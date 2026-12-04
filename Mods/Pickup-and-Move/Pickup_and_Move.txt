@@ -1,11 +1,11 @@
 Pickup and Move
 Version 1.1.2
-ICARUS Week 260
+ICARUS Week 261
 
 Move loaded storage, workbenches and supported processors without emptying them first.
 
-WEEK 260 COMPATIBILITY UPDATE
-- No gameplay changes from Week 259. Mod is playtested and confirmed working with week 260
+WEEK 261 COMPATIBILITY UPDATE
+- Updated native light-slot mount metadata for Week 261. No intended gameplay or feature changes.
 
 BUGFIXES
 1.1.2 - Fixed four incorrect blueprint offsets that could cause a crash
@@ -16,9 +16,9 @@ BUGFIXES
 FEATURES
 - Pick Up and Move loaded storage, workbenches and supported processors.
 - Exact inventory restoration - items return to the same inventory slots they occupied before moving.
-- Tested with IMM 4x storage spaces.
-- Tested with fully occupied inventories of up to 210 slots.
-- Tested with Extra Space I and Extra Space II talents.
+- Supports IMM 4x storage spaces.
+- Supports fully occupied inventories of up to 210 slots.
+- Supports Extra Space I and Extra Space II talents.
 - Carried contents add weight to the player while the deployable is being moved.
 - Displays a cargo box on the player's back while carrying a packed deployable.
 - Uses a fast 0.5-second pickup hold time.
