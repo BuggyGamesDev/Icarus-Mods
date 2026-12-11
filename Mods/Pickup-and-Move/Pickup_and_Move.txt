@@ -1,43 +1,52 @@
 Pickup and Move
-Version 1.1.2
-ICARUS Week 261
+Version 1.2.0
+ICARUS Week 262
 
 Move loaded storage, workbenches and supported processors without emptying them first.
 
-WEEK 261 COMPATIBILITY UPDATE
-- Mod is updated, playtested and confirmed working with week 261
+WEEK 262 COMPATIBILITY UPDATE
+- Mod is updated, playtested and confirmed working with week 262.
+
+NEW IN VERSION 1.2.0
+- Rain Reservoirs, Metal Rain Reservoirs and both Homestead Well variants can now be moved while retaining their water, ice and stored items.
+- Water Barrels and Homestead Water Tanks can now be moved without losing their water.
+- Organic Extractors can now be moved while retaining their biofuel and stored items.
 
 BUGFIXES
-1.1.2 - Fixed four incorrect blueprint offsets that could cause a crash
-1.1.2 - Fixed an issue that could cause a game crash when picking up certain storage.
-1.1.2 - Fixed a bug where moved storage could disappear when loading a prospect without Pickup and Move enabled.
-1.1.1 - Fixed a bug that caused incorrect behavior with the Ice Box when using Pickup and Move, including contents being lost after redeploy.
+- 1.2.0 - Fixed water-storage Pickup and Move changing to Interact after the first move.
+- 1.1.2 - Fixed four incorrect Blueprint offsets that could cause a crash.
+- 1.1.2 - Fixed an issue that could cause a game crash when picking up certain storage.
+- 1.1.2 - Fixed a bug where moved storage could disappear when loading a prospect without Pickup and Move enabled.
+- 1.1.1 - Fixed a bug that caused incorrect Ice Box behavior, including contents being lost after redeploying.
 
 FEATURES
-- Pick Up and Move loaded storage, workbenches and supported processors.
-- Exact inventory restoration - items return to the same inventory slots they occupied before moving.
+- Pick up and move loaded storage, workbenches and supported processors.
+- Exact inventory restoration — items return to their original inventory slots.
 - Supports IMM 4x storage spaces.
 - Supports fully occupied inventories of up to 210 slots.
 - Supports Extra Space I and Extra Space II talents.
-- Carried contents add weight to the player while the deployable is being moved.
+- Carried contents add weight to the player while moving a deployable.
 - Displays a cargo box on the player's back while carrying a packed deployable.
-- Uses a fast 0.5-second pickup hold time.
-- Preserves fuel and auxiliary inventory slots when supported fuel-powered devices are moved.
-- Running supported fuel-powered devices are safely turned off for transport and remain off after redeploy - including the Biofuel Stove.
-- Packed Pickup-and-Move items can be transferred to tame heavy-cargo slots.
-- Includes non-nesting protection for ordinary storage inventories.
-- Keeps normal vanilla Pickup separate from Pickup and Move.
+- Fast 0.5-second pickup hold time.
+- Preserves fuel and auxiliary inventory slots in supported devices.
+- Running fuel-powered devices are safely turned off for transport and remain off after redeployment, including the Biofuel Stove.
+- Packed Pickup and Move items can be transferred to tame heavy-cargo slots.
+- Prevents packed storage from being placed inside ordinary storage inventories.
+- Keeps the normal vanilla Pickup action separate from Pickup and Move.
 
 PREVIOUSLY ADDED IN 1.1.0
 - Packed storage can now be carried in tame heavy-cargo slots.
 
 INSTALLATION
 
-Import this source ZIP into a compatible ICARUS mod manager (IDM/IMM) and build/install the mod with that manager.
-For manual installation into the game mod folder, use the manager-generated PAK file ending in _P.pak; this source ZIP is not itself a runtime PAK.
+Import the source ZIP into a compatible ICARUS mod manager (IDM/IMM), then build and install the mod using that manager.
 
-DEFAULT CONTROL = T
-The control can be rebound in Settings -> Controls
+For manual installation, use the manager-generated PAK file ending in `_P.pak` in the game's mod folder.
+
+The source ZIP itself is not a playable PAK.
+
+DEFAULT CONTROL
+T — Can be rebound in Settings → Controls.
 
 BUG REPORTS
 https://www.nexusmods.com/icarus/mods/338

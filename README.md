@@ -6,5 +6,5 @@ Public ICARUS mod releases by **BuggyGamesDev**.
 
 Move loaded storage, workbenches and supported processors without emptying them first.
 
-Current release: **v1.1.2**  
-Current compatibility: **Week 261**
+Current release: **v1.2.0**  
+Current compatibility: **Week 262**
