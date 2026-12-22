@@ -1,11 +1,11 @@
 Pickup and Move
 Version 1.2.0
-ICARUS Week 262
+ICARUS Week 263
 
 Move loaded storage, workbenches and supported processors without emptying them first.
 
-WEEK 262 COMPATIBILITY UPDATE
-- Mod is updated, playtested and confirmed working with week 262.
+WEEK 263 COMPATIBILITY UPDATE
+- Mod is updated, playtested and confirmed working with week 263.
 
 NEW IN VERSION 1.2.0
 - Rain Reservoirs, Metal Rain Reservoirs and both Homestead Well variants can now be moved while retaining their water, ice and stored items.
